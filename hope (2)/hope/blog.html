@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/42d0903f44.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    .page2 {
+        background-image: url(/hope-img/gallery-main.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+
+    .upper1 {
+        height: 80px;
+        width: 100%;
+        /* border: 2px solid; */
+        display: flex;
+        position: fixed;
+
+        background-color: black;
+        /* text-decoration: none; */
+    }
+
+    .hopeimg {
+        height: 80px;
+        width: 15%;
+        /* border: 2px solid; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .tagsanc {
+        height: 80px;
+        width: 85%;
+        /* border: 2px solid; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .anc {
+        color: white;
+        padding-right: 25px;
+        text-transform: capitalize;
+        text-decoration: none;
+        font-family: sans-serif
+    }
+
+    .ancr {
+        background-color: gold;
+        text-transform: capitalize;
+    }
+
+    .min {
+        height: 400px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .had {
+        font-size: 80px;
+        color: white;
+        font-family: sans-serif;
+    }
+
+    .mainn {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        margin-top: 15px;
+        background-color: aliceblue;
+    }
+
+    .main_second {
+        width: 400px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .blogimg {
+        width: 600px;
+    }
+
+    @media screen and (max-width:450px) {
+        .blogimg {
+
+            width: 292px;
+        }
+
+        .main_box1 {
+            width: 300px;
+        }
+
+
+
+    }
+
+    @media screen and (min-width:1200px) {
+        .mainboxcontant {
+            width: 800px;
+        }
+
+    }
+
+    .blogpara {
+        color: orange;
+        width: 130px;
+    }
+
+    .blogpara:hover {
+        color: black;
+    }
+
+    .main_box1 {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        gap: 10px;
+
+    }
+
+    .mainboxcontant {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        width: 600px;
+    }
+
+    .bloghead:hover {
+        color: orange;
+    }
+
+    .blogp {
+        color: gray;
+        line-height: 28px;
+    }
+
+    .blogbody {
+        width: 600px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .bodybox {
+        width: 292px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .blogimg2 {
+        width: 292px;
+        height: 225px;
+    }
+
+    input {
+        width: 300px;
+        height: 50px;
+
+        font-size: 25px;
+    }
+
+    .blogimg3 {
+        height: 200px;
+        width: 300px;
+    }
+
+    .blogcontainer {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .blogimg2:hover {
+        transform: scale(1.01);
+        overflow: hidden;
+
+    }
+
+    .blogpara1 {
+        background-color: orange;
+        height: 50px;
+        align-content: center;
+
+    }
+
+    .blogbutton {
+        height: 50px;
+        width: 50px;
+        border-radius: 50px;
+        background-color: white;
+    }
+
+    .blogbutton:hover {
+        background-color: orange;
+    }
+
+    .blogicon {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-content: center;
+        width: 300px;
+        flex-wrap: wrap;
+        gap: 10px;
+        height: 100px;
+    }
+
+    .foot2 {
+        padding: 15px;
+        display: flex;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+    }
+
+    .foot2block {
+        height: 200px;
+        width: 189px;
+        line-height: 30px;
+    }
+
+    .footlast {
+        text-align: center;
+    }
+
+    .footlast1 {
+        height: 50px;
+        color: grey;
+    }
+
+    .icon {
+        justify-content: space-between;
+        display: flex;
+    }
+
+    .underline {
+        text-decoration: none;
+        color: gray;
+    }
+
+    .underline:hover {
+        color: orange;
+    }
+
+    li {
+        list-style: none;
+    }
+
+    hr {
+        border: 1px solid black;
+        width: 300px;
+    }
+
+    .feed {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        width: 300px;
+    }
+
+    /* link */
+
+
+      .anc {
+    color: white;
+    padding-right: 25px;
+    text-transform: capitalize;
+    text-decoration: none;
+    font-family: sans-serif
+  }
+
+  .ancr {
+    background-color: gold;
+    text-transform: capitalize;
+  }
+</style>
+
+<body>
+    <div class="page2">
+
+
+         <div class="tagsanc">
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/index.html" class="anc">Home</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/about-help.html" class="anc">About hope</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/gallery.html" class="anc">gallery</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/volunter.html" class="anc">Volunteer</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/index5-blog.html" class="anc">blog</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/causes.html" class="anc">causes</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/contact.html" class="anc">Contact</a>
+        <button class="ancr">donate</button>
+      </div>
+        <div class="min">
+            <h1 class="had">Blog</h1>
+        </div>
+    </div>
+    <div class="mainn">
+
+  
+
+        <div class="blogbody">
+            <div class="main_box1">
+                <div><img class="blogimg " src="/hope-img/blog-09_medium.jpg" alt=""></div>
+                <div class="mainboxcontant">
+                    <p class="blogpara">Hope</p>
+                    <h1 class="bloghead">Building clean-water system for rural poor</h1>
+                    <p class="blogp">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute</p>
+                    <p class="blogpara">Continue Reading</p>
+                </div>
+            </div>
+            <div class="bodybox">
+                <div>
+                    <img class="blogimg2" src="/hope-img/blog-15_medium.jpg" alt="">
+                </div>
+                <div>
+                    <p class="blogpara">Hope</p>
+                    <h1 class="bloghead">Self motivation how to keep yourself</h1>
+                    <p class="blogp">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute</p>
+                    <p class="blogpara">Continue Reading</p>
+                </div>
+            </div>
+            <div class="bodybox">
+                <div>
+                    <img class="blogimg2" src="/hope-img/gallery-08.jpg" alt="">
+                </div>
+                <div>
+                    <p class="blogpara">Hope</p>
+                    <h1 class="bloghead">Deciphering Marketing Lingo For Small</h1>
+                    <p class="blogp">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute</p>
+                    <p class="blogpara">Continue Reading</p>
+                </div>
+            </div>
+            <div class="bodybox">
+                <div>
+                    <img class="blogimg2" src="/hope-img/gallery-07.jpg" alt="">
+                </div>
+                <div>
+                    <p class="blogpara">Hope</p>
+                    <h1 class="bloghead">Business Cards Does Your Business</h1>
+                    <p class="blogp">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute</p>
+                    <p class="blogpara">Continue Reading</p>
+                </div>
+            </div>
+            <div class="bodybox">
+                <div>
+                    <img class="blogimg2" src="/hope-img/blog-11_thumbnail.jpg" alt="">
+                </div>
+                <div>
+                    <p class="blogpara">Hope</p>
+                    <h1 class="bloghead">Where To Look For Cheap Brochure</h1>
+                    <p class="blogp">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute</p>
+                    <p class="blogpara">Continue Reading</p>
+                </div>
+            </div>
+            <div class="bodybox">
+                <div>
+                    <img class="blogimg2" src="/hope-img/blog-13_medium.jpg" alt="">
+                </div>
+                <div>
+                    <p class="blogpara">Hope</p>
+                    <h1 class="bloghead">Free Philippine Real Estate Ads Forums</h1>
+                    <p class="blogp">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute</p>
+                    <p class="blogpara">Continue Reading</p>
+                </div>
+            </div>
+            <div class="bodybox">
+                <div>
+                    <img class="blogimg2" src="/hope-img/blog-10_medium.jpg" alt="">
+                </div>
+                <div>
+                    <p class="blogpara">Hope</p>
+                    <h1 class="bloghead">First charity activity of this summer</h1>
+                    <p class="blogp">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute</p>
+                    <p class="blogpara">Continue Reading</p>
+                </div>
+            </div>
+        </div>
+        <div class="main_second">
+            <div><input type="search" placeholder="Search"></div>
+            <div>
+                <h4 class="bloghead">News & Update</h4>
+                <hr>
+                <h4 class="bloghead">Site of the Month</h4>
+                <hr>
+                <h4 class="bloghead"> Tips & Tutorials</h4>
+                <hr>
+                <h4 class="bloghead">Joomla Plugins</h4>
+                <hr>
+                <h4 class="bloghead">Joomla Security</h4>
+                <hr>
+                <h4 class="bloghead">Joomla Templates</h4>
+                <hr>
+            </div>
+            <div class="blogcontainer">
+                <div>
+                    <h3>Popular Post</h3>
+                </div>
+
+                <div><img class="blogimg3" src="/hope-img/blog-15_thumbnail.jpg" alt="">
+                    <p class="bloghead">Self motivation how to keep yourself</p>
+                </div>
+                <hr>
+                <div><img class="blogimg3" src="/hope-img/blog-14_medium.jpg" alt="">
+                    <p class="bloghead">Business Cards Does Your Business</p>
+                </div>
+                <hr>
+                <div><img class="blogimg3" src="/hope-img/gallery-06.jpg" alt="">
+                    <p class="bloghead">Free Philippine Real Estate Ads Forums</p>
+                </div>
+                <hr>
+                <div><img class="blogimg3" src="/hope-img/gallery-08.jpg" alt="">
+                    <p class="bloghead">Deciphering Marketing Lingo For Small</p>
+                </div>
+                <hr>
+                <div><img class="blogimg3" src="/hope-img/blog-11_thumbnail.jpg" alt="">
+                    <p class="bloghead">Where To Look For Cheap Brochure</p>
+                </div>
+                <hr>
+                <div><img class="blogimg3" src="/hope-img/blog-10_medium.jpg" alt="">
+                    <p class="bloghead">First charity activity of this summer</p>
+                </div>
+                <hr>
+            </div>
+            <div class="feed">
+                <h1>Instagram feed</h1>
+                <p class="blogpara1">COM_SPPAGEBUILDER_ADDON INSTAGRAM ERORR</p>
+            </div>
+            <div class="blogicon">
+                <button class="blogbutton"><i class="fa-brands fa-facebook-f"></i></button>
+                <button class="blogbutton"><i class="fa-brands fa-twitter"></i></button>
+                <button class="blogbutton"><i class="fa-solid fa-p"></i></button>
+                <button class="blogbutton"><i class="fa-brands fa-linkedin-in"></i></button>
+                <button class="blogbutton"><i class="fa-solid fa-t"></i></button>
+            </div>
+        </div>
+    </div>
+    <div class="foot2">
+        <div class="foot2block"><img src="/image/bottom-logo (1).png" alt="">
+            <p>212 Saint James Drive,
+                Lancaster, Pennsylvania,
+                17670
+            </p>
+        </div>
+        <div class="foot2block">
+            <h2>About us</h2>
+            <ul>
+                <li><a class="underline" href="">Who We Are</a></li>
+                <li><a class="underline" href="">How We Work</a></li>
+                <li><a class="underline" href="">Financial</a></li>
+            </ul>
+        </div>
+        <div class="foot2block">
+            <h2>Your Help</h2>
+            <ul>
+                <li class=""><a class="underline" href="">Leave a Legacy</a></li>
+                <li class=""><a class="underline" href="">Monthly Giving</a></li>
+                <li class=""><a class="underline" href="">One-Time Donation</a></li>
+            </ul>
+        </div>
+        <div class="foot2block">
+            <h2>Our Impact</h2>
+            <ul>
+                <li><a class="underline" href="">Child Protection</a></li>
+                <li><a class="underline" href="">Clean Water</a></li>
+                <li><a class="underline" href="">Disaster Relief</a></li>
+            </ul>
+        </div>
+        <div class="foot2block">
+            <h2>Follow Us</h2>
+            <div class="icon"><i class="fa-brands fa-facebook-f"></i><i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-google-plus-g"></i><i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="footlast1">
+        <p class="footlast">Copyright © Hope 2025. All Rights Reserved.</p>
+    </div>
+
+</body>
+
+</html>

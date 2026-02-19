@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /* {border: 2px solid red;} */
+    .gallery-main3 {
+        background-image: url(/hope-img/gallery-main.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .min {
+        height: 400px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .main-section {
+        font-size: 80px;
+        color: white;
+        font-family: sans-serif;
+    }
+
+    .main-content {
+        margin: 15px;
+    }
+
+    .main-content2 {
+        text-align: center;
+
+    }
+
+    .head43 {
+        font-size: 40px;
+        font-family: sans-serif;
+        font-weight: bolder;
+    }
+
+    .para33 {
+        font-size: 20px;
+        font-family: sans-serif;
+        color: grey;
+    }
+
+    .span33 {
+        color: orange;
+    }
+
+    .container1 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: 30px;
+    }
+
+    .img43 {
+        height: 300px;
+        width: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    @media screen and (min-width:1024px) {
+        .img43 {
+            height: 320px;
+            width: 315px;
+        }
+
+    }
+
+    .item1 {
+        background-image: url(/hope-img/gallery-01.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .item2 {
+        background-image: url(/hope-img/gallery-02.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .item3 {
+        background-image: url(/hope-img/gallery-03.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .item4 {
+        background-image: url(/hope-img/gallery-04.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .item5 {
+        background-image: url(/hope-img/gallery-05.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .item6 {
+        background-image: url(/hope-img/gallery-06.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .item7 {
+        background-image: url(/hope-img/gallery-07.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .item8 {
+        background-image: url(/hope-img/gallery-08.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .item9 {
+        background-image: url(/hope-img/gallery-09.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .view-more-btn {
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+    }
+
+    .view-butn {
+        height: 75px;
+        width: 200px;
+        background-color: orange;
+        /* border-radius: 9px; */
+    }
+
+    .view-butn:hover {
+        background-color: black;
+        color: white;
+    }
+
+    .volunteer {
+        background-color: orange;
+        text-align: center;
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .head7 {
+        font-size: 60px;
+        font-family: sans-serif;
+    }
+
+    .para-new {
+        font-size: 20px;
+        font-family: sans-serif;
+    }
+
+    .join-us {
+        height: 42px;
+        width: 123PX;
+        border-radius: 9PX;
+        font-weight: bolder;
+        font-size: 17PX;
+    }
+
+    .join:hover {
+        background-color: black;
+        color: white;
+    }
+
+    .foot2 {
+        padding: 15px;
+        display: flex;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+    }
+
+    .foot2block {
+        height: 200px;
+        width: 189px;
+        line-height: 30px;
+    }
+
+    .end-page {
+        text-align: center;
+    }
+
+    .end-page2 {
+        height: 50px;
+        color: grey;
+    }
+
+    .icon {
+        justify-content: space-between;
+        display: flex;
+    }
+
+    .underline {
+        text-decoration: none;
+        color: gray;
+    }
+
+    .underline:hover {
+        color: orange;
+    }
+
+    li {
+        list-style: none;
+    }
+
+    .containbox:hover {
+        transform: scale(10.5);
+        background-color: yellow;
+        opacity: 0.6;
+    }
+
+    .containbox {
+        height: 30px;
+        width: 30px;
+
+        transition-property: all;
+        transition-duration: 2s;
+        transition-delay: 0s;
+        transition-timing-function: ease-in-out;
+    }
+
+
+
+      .tagsanc {
+    height: 80px;
+    width: 85%;
+    /* border: 2px solid; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+  }
+
+  .anc {
+    color: white;
+    padding-right: 25px;
+    text-transform: capitalize;
+    text-decoration: none;
+    font-family: sans-serif
+  }
+
+  .ancr {
+    background-color: gold;
+    text-transform: capitalize;
+  }
+</style>
+
+<body>
+    <div class="gallery-main3">
+
+  <div class="tagsanc">
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/index.html" class="anc">Home</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/about-help.html" class="anc">About hope</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/index3-gallery.html" class="anc">gallery</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/volunter.html" class="anc">Volunteer</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/blog.html" class="anc">blog</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/causes.html" class="anc">causes</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/contact.html" class="anc">Contact</a>
+        <button class="ancr">donate</button>
+      </div>
+
+        <div class="min">
+            <h1 class="main-section">Gallery</h1>
+        </div>
+    </div>
+    <div class="main-content2">
+        <div class="main-content">
+            <h1 class="head43">We hope to make this <span class="span33">World Happier</span></h1>
+            <p class="para33">International giving can be complex. We've donated $321,000 to 20
+                countries charities in just the past five years.</p>
+        </div>
+    </div>
+    <div class="container1">
+        <div class="img43 item1">
+            <div class="containbox"> </div>
+        </div>
+        <div class="img43 item2">
+            <div class="containbox"> </div>
+        </div>
+        <div class="img43 item3">
+            <div class="containbox"> </div>
+        </div>
+        <div class="img43 item4">
+            <div class="containbox"> </div>
+        </div>
+        <div class="img43 item5">
+            <div class="containbox"> </div>
+        </div>
+        <div class="img43 item6">
+            <div class="containbox"> </div>
+        </div>
+        <div class="img43 item7">
+            <div class="containbox"> </div>
+        </div>
+        <div class="img43 item8">
+            <div class="containbox"> </div>
+        </div>
+        <div class="img43 item9">
+            <div class="containbox"> </div>
+        </div>
+    </div>
+    <div class="view">
+        <div class="view-more-btn">
+            <button class="view-butn">
+                <h1>View More</h1>
+            </button>
+        </div>
+    </div>
+    <div class="volunteer">
+        <h2 class="head7">Become a volunteer</h2>
+        <p class="para-new">Join us for a better life and beautiful future</p>
+        <button class="join-us join"> Join us Now</button>
+    </div>
+    <div class="foot2">
+        <div class="foot2block"><img src="/image/bottom-logo (1).png" alt="">
+            <p>212 Saint James Drive,
+                Lancaster, Pennsylvania,
+                17670
+            </p>
+        </div>
+        <div class="foot2block">
+            <h2>About us</h2>
+            <ul>
+                <li><a class="underline" href="">Who We Are</a></li>
+                <li><a class="underline" href="">How We Work</a></li>
+                <li><a class="underline" href="">Financial</a></li>
+            </ul>
+        </div>
+        <div class="foot2block">
+            <h2>Your Help</h2>
+            <ul>
+                <li class=""><a class="underline" href="">Leave a Legacy</a></li>
+                <li class=""><a class="underline" href="">Monthly Giving</a></li>
+                <li class=""><a class="underline" href="">One-Time Donation</a></li>
+            </ul>
+        </div>
+        <div class="foot2block">
+            <h2>Our Impact</h2>
+            <ul>
+                <li><a class="underline" href="">Child Protection</a></li>
+                <li><a class="underline" href="">Clean Water</a></li>
+                <li><a class="underline" href="">Disaster Relief</a></li>
+            </ul>
+        </div>
+        <div class="foot2block">
+            <h2>Follow Us</h2>
+            <div class="icon"><i class="fa-brands fa-facebook-f"></i><i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-google-plus-g"></i><i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="end-page2">
+        <p class="end-page">Copyright © Hope 2025. All Rights Reserved.</p>
+    </div>
+</body>
+
+</html>

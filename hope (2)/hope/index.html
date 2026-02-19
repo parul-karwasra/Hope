@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <script src="https://kit.fontawesome.com/42d0903f44.js" crossorigin="anonymous"></script>
+
+</head>
+<style>
+  .main {
+    background-image: url(/hope-img/WhatsApp\ Image\ 2025-07-05\ at\ 09.36.50_d1c9cb4e.jpg);
+    background-position: center;
+    background-size: cover;
+  }
+
+  .mainblock {
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+
+    padding: 19px;
+    justify-content: center;
+    align-content: center;
+  }
+
+  .head {
+    font-size: clamp(3rem, -9rem + 25vw, 7rem);
+    color: white;
+    font-family: sans-serif;
+  }
+
+  .para {
+    font-size: clamp(0.9375rem, -0.2344rem + 3.75vw, 1.875rem);
+    color: white;
+    font-family: sans-serif;
+  }
+
+  .buton {
+    width: 300px;
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+  .button {
+    height: 50px;
+    width: 120px;
+    border-radius: 9px;
+    font-weight: 600;
+    font-size: 19px;
+  }
+
+  .buton1:hover {
+    background-color: orange;
+  }
+
+  .button1 {
+    background-color: orange;
+    font-weight: bolder;
+  }
+
+  .button1:hover {
+    background-color: black;
+    color: white;
+  }
+
+  .table2 {
+    display: flex;
+    align-items: center;
+
+    justify-content: space-around;
+    flex-wrap: wrap;
+    flex-basis: 300px;
+    padding: 10px;
+  }
+
+  .imgcontant {
+    width: 200px;
+    height: 150px;
+    object-fit: contain;
+    padding: 10px;
+
+  }
+
+  .tablex {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: aliceblue;
+    padding: 10px;
+  }
+
+  .table3block1 {
+    width: 400px;
+  }
+
+  .table3block2 {
+    display: flex;
+    flex-wrap: wrap;
+    /* width: 400px; */
+    justify-content: space-around;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .head2 {
+    font-size: 49px;
+    /* height: 180px; */
+    font-family: sans-serif;
+  }
+
+  .span {
+    color: orange;
+  }
+
+  .button3 {
+    height: 60px;
+    width: 150px;
+    border-radius: 9px;
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+    font-weight: bolder;
+  }
+
+  .box1 {
+    display: flex;
+    width: 200px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+
+  .box2 {
+    display: flex;
+    width: 200px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+
+  .img2 {
+    height: 70px;
+    width: 70px;
+  }
+
+  .table4 {
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .box5 {
+    width: 424px;
+  }
+
+  .img3 {
+    width: 300px;
+    height: 400px;
+  }
+
+  .head3 {
+    font-size: 60px;
+
+    font-family: sans-serif;
+
+  }
+
+  .button4 {
+    height: 50px;
+    width: 100px;
+    font-weight: 1000px;
+    font-family: sans-serif;
+  }
+
+  .button5 {
+    height: 60px;
+    width: 150px;
+    border-radius: 9px;
+    background-color: black;
+    color: white;
+    font-weight: bolder;
+    font-family: sans-serif;
+  }
+
+  .table6 {
+    text-align: center;
+  }
+
+  .head4 {
+    font-size: 70px;
+    font-family: sans-serif;
+    font-weight: bolder;
+  }
+
+  .para3 {
+    font-size: 20px;
+    font-family: sans-serif;
+    color: grey;
+  }
+
+  .photo {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .threephoto {
+    position: relative;
+    left: 30px;
+    width: 267px;
+  }
+
+  .photo1 {
+    height: 520px;
+    width: 300px;
+    border: 1px solid grey;
+    border-radius: 5px;
+  }
+
+  .photo1:hover {
+    box-shadow: 10px 10px 10px 10px aliceblue;
+  }
+
+  .head5 {
+    font-family: sans-serif;
+    font-weight: bolder;
+  }
+
+  .para4 {
+    font-family: sans-serif;
+    font-weight: bolder;
+  }
+
+  .img4 {
+    border-radius: 8px;
+    width: 287px;
+  }
+
+  .read:hover {
+    color: orange;
+  }
+
+  .foot {
+    background-image: url(/image/four);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+
+  .footblock {
+    text-align: center;
+    width: 252px;
+    height: 200px;
+    gap: 10px;
+  }
+
+  .head6 {
+    color: orange;
+    font-size: 60px;
+    font-weight: bolder;
+    font-family: sans-serif;
+  }
+
+  .span2 {
+    color: white;
+    font-size: 20px;
+    font-family: sans-serif;
+  }
+
+  .that {
+    line-height: 46px;
+    background-color: orange;
+    text-align: center;
+    padding: 15px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .head7 {
+    font-size: 60px;
+    font-family: sans-serif;
+  }
+
+  .para5 {
+    font-size: 20px;
+    font-family: sans-serif;
+  }
+
+  .button6 {
+    height: 42px;
+    width: 123PX;
+    border-radius: 9PX;
+    font-weight: bolder;
+    font-size: 17PX;
+  }
+
+  .join:hover {
+    background-color: black;
+    color: white;
+  }
+
+  .foot2 {
+    padding: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+  }
+
+  .foot2block {
+    height: 200px;
+    width: 189px;
+    line-height: 30px;
+
+  }
+
+
+  .footlast {
+    text-align: center;
+  }
+
+  .footlast1 {
+    height: 50px;
+    color: grey;
+  }
+
+  .icon {
+    justify-content: space-between;
+    display: flex;
+  }
+
+  .underline {
+    text-decoration: none;
+    color: gray;
+  }
+
+  .underline:hover {
+    color: orange;
+  }
+
+  li {
+    list-style: none;
+
+  }
+
+  .upper1 {
+    height: 80px;
+    width: 100%;
+    /* border: 2px solid; */
+    display: flex;
+    position: sticky;
+    top: 0;
+    background-color: black;
+    /* text-decoration: none; */
+  }
+
+
+  .hopeimg {
+    height: 80px;
+    width: 15%;
+    /* border: 2px solid; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+  /* navbar */
+
+  .tagsanc {
+    height: 80px;
+    width: 85%;
+    /* border: 2px solid; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+  }
+
+  .anc {
+    color: white;
+    padding-right: 25px;
+    text-transform: capitalize;
+    text-decoration: none;
+    font-family: sans-serif
+  }
+
+  .ancr {
+    background-color: gold;
+    text-transform: capitalize;
+  }
+</style>
+
+<body>
+  <div class="main">
+    <div class="upper1">
+      <div class="hopeimg">
+        <img src="https://demo.joomshaper.com/2017/hope/templates/shaper_hope/images/presets/preset1/logo@2x.png" alt=""
+          height="30px" width="80%">
+      </div>
+      <div class="tagsanc">
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/index1.html" class="anc">Home</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/about-help.html" class="anc">About hope</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/gallery.html" class="anc">gallery</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/volunter.html" class="anc">Volunteer</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/blog.html" class="anc">blog</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/causes.html" class="anc">causes</a>
+        <a href="http://127.0.0.1:5500/hope%20(2)/hope/contact.html" class="anc">Contact</a>
+        <button class="ancr">donate</button>
+      </div>
+    </div>
+    <div class="mainblock">
+      <h1 class="head">Hope For Humanity</h1>
+      <p class="para">GIVEING A HELPING HAND THOSE WHO NEET IT</p>
+      <div class="buton">
+        <button class="button buton1">Get Started</button>
+        <button class="button button1">Donate Now</button>
+      </div>
+
+    </div>
+  </div>
+  <div class="table2">
+    <div><img class="imgcontant" src="/hope-img/01.png" alt="" /></div>
+    <div><img class="imgcontant" src="/hope-img/02.png" alt="" /></div>
+    <div><img class="imgcontant" src="/hope-img/03.png" alt="" /></div>
+    <div><img class="imgcontant" src="/hope-img/04.png" alt="" /></div>
+  </div>
+  <div class="tablex">
+    <div class="table3block1">
+      <div>
+        <h1 class="head2">
+          Story About <span class="span">What We do</span>
+        </h1>
+        <p>
+          Since the very beginning Hope Joomla theme has been about one thing:
+          improving the lives of others by any means. From design, solutions
+          and support, everything we do aims to help those who have limited
+          resources.
+        </p>
+        <button class="button3">Know More</button>
+      </div>
+    </div>
+    <div class="table3block2">
+      <div class="table3block2box box1">
+        <div>
+          <img class="img2" src="/hope-img/leave a legacy.svg" alt="" />
+          <h3>Leave a Legacy</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+          </p>
+        </div>
+        <div>
+          <img class="img2" src="/hope-img/become a fundraiser.svg" alt="" />
+          <h3>Become a Fundraiser</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+          </p>
+        </div>
+      </div>
+      <div class="table3block2box box2">
+        <div>
+          <img class="img2" src="/hope-img/make donation.svg" alt="" />
+          <h3>Make Donation</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+          </p>
+        </div>
+        <div>
+          <img class="img2" src="/hope-img/become a volunteer.svg" alt="" />
+          <h3>Become A Volunteer</h3>
+          <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit, </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="table4">
+    <div class="table4block box4">
+      <div> <img class="img3" src="/hope-img/important-event.jpg" alt=""></div>
+    </div>
+    <div class="table4block box5">
+      <h1 class="head3">An Important <br>Event <span class="span">For <br>Charity</span></h1>
+      <p class="para2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+        ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation</p><br>
+      <button class="button4">$10</button>
+      <button class="button4">$50</button>
+      <button class="button4">$100</button>
+      <button class="button4">More</button><br><br>
+      <button class="button5">Donate Now</button>
+    </div>
+
+  </div>
+  <div class="table6">
+    <h1 class="head4">Featured <span class="span">Causes</span></h1>
+    <p class="para3">In just a short amount of time we have already had a staggering and truly heartwarming <br>
+      amount of success.</p>
+  </div>
+  <div class="photo">
+    <div class="photo1 pho">
+      <div>
+        <img class="img4" src="https://demo.joomshaper.com/2017/hope/images/2017/09/19/blog-01_thumbnail.jpg" alt="">
+      </div>
+      <div class="threephoto">
+        <h2 class="head5">Many different ways today to find</h2>
+        <p class="para4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor labore.
+        <p class="para4 read">Read More <i class="fa-solid fa-arrow-right"></i></p>
+        </p>
+      </div>
+    </div>
+    <div class="photo1">
+      <div><img class="img4" src="https://demo.joomshaper.com/2017/hope/images/2017/09/19/blog-02_thumbnail.jpg" alt="">
+      </div>
+      <div class="threephoto">
+        <h2 class="head5">Keep Teachers in the Classroom</h2>
+        <p class="para4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor labore.
+        <p class="para4 read">Read More <i class="fa-solid fa-arrow-right"></i></p>
+        </p>
+      </div>
+    </div>
+    <div class="photo1">
+      <div>
+        <img class="img4" src="https://demo.joomshaper.com/2017/hope/images/2017/09/19/blog-03_thumbnail.jpg" alt="">
+      </div>
+      <div class="threephoto">
+        <h2 class="head5"> Raise fund to helping little hands </h2>
+        <p class="para4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor labore.
+        <p class="para4 read">Read More <i class="fa-solid fa-arrow-right"></i></p>
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="footblock">
+      <h2 class="head6">$1500K
+      </h2><span class="span2"> Donation</span>
+    </div>
+    <div class="footblock">
+      <h2 class="head6">400+</h2>
+      <span class="span2">Volunteers</span>
+    </div>
+    <div class="footblock">
+      <h2 class="head6">7500+</h2>
+      <span class="span2">People Rescued</span>
+    </div>
+    <div class="footblock">
+      <h2 class="head6">37K</h2>
+      <span class="span2">Countries</span>
+    </div>
+  </div>
+  <div class="that">
+    <h2 class="head7">Become a volunteer</h2>
+    <p class="para5">Join us for a better life and beautiful future</p>
+    <button class="button6 join"> Join us Now</button>
+  </div>
+  <div class="foot2">
+    <div class="foot2block"><img src="/image/bottom-logo (1).png" alt="">
+      <p>212 Saint James Drive,
+        Lancaster, Pennsylvania,
+        17670
+      </p>
+    </div>
+    <div class="foot2block">
+      <h2>About us</h2>
+      <ul>
+        <li><a class="underline" href="">Who We Are</a></li>
+        <li><a class="underline" href="">How We Work</a></li>
+        <li><a class="underline" href="">Financial</a></li>
+      </ul>
+    </div>
+    <div class="foot2block">
+      <h2>Your Help</h2>
+      <ul>
+        <li class=""><a class="underline" href="">Leave a Legacy</a></li>
+        <li class=""><a class="underline" href="">Monthly Giving</a></li>
+        <li class=""><a class="underline" href="">One-Time Donation</a></li>
+      </ul>
+    </div>
+    <div class="foot2block">
+      <h2>Our Impact</h2>
+      <ul>
+        <li><a class="underline" href="">Child Protection</a></li>
+        <li><a class="underline" href="">Clean Water</a></li>
+        <li><a class="underline" href="">Disaster Relief</a></li>
+      </ul>
+    </div>
+    <div class="foot2block">
+      <h2>Follow Us</h2>
+      <div class="icon"><i class="fa-brands fa-facebook-f"></i><i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-google-plus-g"></i><i class="fa-brands fa-instagram"></i>
+      </div>
+    </div>
+  </div>
+  <hr>
+  <div class="footlast1">
+    <p class="footlast">Copyright © Hope 2025. All Rights Reserved.</p>
+  </div>
+</body>
+
+</html>
